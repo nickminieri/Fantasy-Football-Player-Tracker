@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-11-30 01:47 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-11-30 11:03 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -29,8 +29,8 @@ _Auto-generated 2026-11-30 01:47 UTC · Sleeper league `1353605511664115712` · 
 | WR | Jordan Watkins | SF | #10 | Out | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
+| TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
 | TE | Oscar Delp | NO | #2 | Active | 23 | 0 |
-| TE | Eli Stowers | PHI | #3 | Active | 23 | 0 |
 | K | Cameron Dicker | LAC | #1 | Active | 26 | 4 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
 | DEF | Denver Broncos | DEN | — | Active | — | — |
