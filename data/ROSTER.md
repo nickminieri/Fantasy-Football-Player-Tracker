@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-11-29 19:30 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-11-30 01:47 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -14,17 +14,17 @@ _Auto-generated 2026-11-29 19:30 UTC · Sleeper league `1353605511664115712` · 
 | RB | Aaron Jones Sr. | MIN | #2 | Active | 31 | 9 |
 | RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
+| RB | Audric Estime | NO | #3 | Active | 23 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
-| RB | Audric Estime | NO | #4 | Active | 23 | 2 |
-| RB | Seth McGowan | IND | #4 | Out | 25 | 0 |
+| RB | Seth McGowan | IND | #5 | Out | 25 | 0 |
 | RB | Tank Bigsby | PHI | #5 | IR | 24 | 3 |
 | RB | Tyrone Tracy Jr. | NYG | #5 | IR | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
+| WR | Mike Evans | SF | #1 | Active | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
-| WR | Denzel Boston | CLE | #2 | Questionable | 22 | 0 |
+| WR | Denzel Boston | CLE | #8 | Out | 22 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | WR | Jordan Watkins | SF | #10 | Out | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
@@ -37,6 +37,8 @@ _Auto-generated 2026-11-29 19:30 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Patrick Mahomes** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
+- **Josh Allen** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Bills edge Chiefs with last-second FG in low-scoring battle](https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving)
 - **Patrick Mahomes** — [Bills edge Chiefs with last-second FG in low-scoring battle](https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving)
 - **Josh Allen** — [Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions](https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions)
@@ -60,5 +62,3 @@ _Auto-generated 2026-11-29 19:30 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Kansas City Chiefs tight end Travis Kelce's top moments at Arrowhead Stadium](https://www.espn.com/nfl/story/_/id/50513358/chiefs-travis-kelce-100-games-arrowhead-taylor-swift)
 - **Stefon Diggs** — [Fantasy football matchup ranks: Upgrade Jonah Coleman, downgrade Brock Purdy](https://www.espn.com/fantasy/football/story/_/id/50513739/fantasy-football-rankings-best-worst-matchup-qb-rb-wr-te)
 - **Tony Pollard** — [Fantasy football matchup ranks: Upgrade Jonah Coleman, downgrade Brock Purdy](https://www.espn.com/fantasy/football/story/_/id/50513739/fantasy-football-rankings-best-worst-matchup-qb-rb-wr-te)
-- **Tony Pollard** — [Facts vs. Feelings: Bye-mageddon means getting comfortable with the uncomfortable](https://www.espn.com/fantasy/football/story/_/id/50514411/facts-feelings-fantasy-advice-week-11)
-- **Stefon Diggs** — [Facts vs. Feelings: Bye-mageddon means getting comfortable with the uncomfortable](https://www.espn.com/fantasy/football/story/_/id/50514411/facts-feelings-fantasy-advice-week-11)
