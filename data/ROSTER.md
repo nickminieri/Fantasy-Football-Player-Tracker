@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-11-30 11:03 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-01 00:13 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,7 @@ _Auto-generated 2026-11-30 11:03 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Samaje Perine** — [Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13)
 - **Patrick Mahomes** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Bills edge Chiefs with last-second FG in low-scoring battle](https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving)
@@ -61,4 +62,3 @@ _Auto-generated 2026-11-30 11:03 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Whether it's against backup QBs or not, the Bills' defense is rolling](https://www.espn.com/nfl/story/_/id/50531689/bills-defense-backup-qbs-amani-hooker)
 - **Patrick Mahomes** — [Kansas City Chiefs tight end Travis Kelce's top moments at Arrowhead Stadium](https://www.espn.com/nfl/story/_/id/50513358/chiefs-travis-kelce-100-games-arrowhead-taylor-swift)
 - **Stefon Diggs** — [Fantasy football matchup ranks: Upgrade Jonah Coleman, downgrade Brock Purdy](https://www.espn.com/fantasy/football/story/_/id/50513739/fantasy-football-rankings-best-worst-matchup-qb-rb-wr-te)
-- **Tony Pollard** — [Fantasy football matchup ranks: Upgrade Jonah Coleman, downgrade Brock Purdy](https://www.espn.com/fantasy/football/story/_/id/50513739/fantasy-football-rankings-best-worst-matchup-qb-rb-wr-te)
