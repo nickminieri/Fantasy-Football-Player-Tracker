@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-01 16:26 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-02 14:01 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -11,21 +11,21 @@ _Auto-generated 2026-12-01 16:26 UTC · Sleeper league `1353605511664115712` · 
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
-| RB | Aaron Jones Sr. | MIN | #2 | Active | 31 | 9 |
+| RB | Aaron Jones Sr. | MIN | #2 | Active | 32 | 9 |
 | RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Audric Estime | NO | #3 | Active | 23 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
+| RB | Tank Bigsby | PHI | #3 | IR | 24 | 3 |
 | RB | Seth McGowan | IND | #4 | Out | 25 | 0 |
-| RB | Tank Bigsby | PHI | #5 | IR | 24 | 3 |
 | RB | Tyrone Tracy Jr. | NYG | #5 | IR | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
-| WR | Denzel Boston | CLE | #1 | Out | 22 | 0 |
+| WR | Denzel Boston | CLE | #1 | Questionable | 22 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Active | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
-| WR | Jordan Watkins | SF | #4 | Out | 24 | 1 |
+| WR | Jordan Watkins | SF | #4 | Questionable | 24 | 1 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
@@ -37,6 +37,10 @@ _Auto-generated 2026-12-01 16:26 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Allen, Chase, Likely and more Knockout league pickups for Week 13](https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13)
+- **Samaje Perine** — [Rest-of-season rankings: Cam Ward, Blake Corum continue climb, Chase Brown falls](https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings)
+- **Josh Allen** — [2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more](https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach)
+- **Stefon Diggs** — [Improved defense lies at heart of Commanders' surge](https://www.espn.com/nfl/story/_/id/50657594/commanders-nfc-east-contenders-reasons-defense-daniels)
 - **Stefon Diggs** — [Fantasy football buzz: Hubbard, Coker shine as Carolina's offense comes alive](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
 - **Samaje Perine** — [Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13)
 - **Patrick Mahomes** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
@@ -58,7 +62,3 @@ _Auto-generated 2026-12-01 16:26 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [What to know to set your lineup: Nix, Ward viable options if your QB is on bye](https://www.espn.com/fantasy/football/story/_/id/50531472/fantasy-football-start-sit-week-11-need-know)
 - **Tony Pollard** — [What to know to set your lineup: Nix, Ward viable options if your QB is on bye](https://www.espn.com/fantasy/football/story/_/id/50531472/fantasy-football-start-sit-week-11-need-know)
 - **Stefon Diggs** — [Which of these 15 pass catchers should you trust going forward?](https://www.espn.com/fantasy/football/story/_/id/50520521/fantasy-football-trade-value-start-sit-wr-te)
-- **Josh Allen** — [Fantasy buzz: Breaking down 11 key fantasy football stats for Week 11](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
-- **Mark Andrews** — [Fantasy buzz: Breaking down 11 key fantasy football stats for Week 11](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
-- **Josh Allen** — [Whether it's against backup QBs or not, the Bills' defense is rolling](https://www.espn.com/nfl/story/_/id/50531689/bills-defense-backup-qbs-amani-hooker)
-- **Patrick Mahomes** — [Kansas City Chiefs tight end Travis Kelce's top moments at Arrowhead Stadium](https://www.espn.com/nfl/story/_/id/50513358/chiefs-travis-kelce-100-games-arrowhead-taylor-swift)
