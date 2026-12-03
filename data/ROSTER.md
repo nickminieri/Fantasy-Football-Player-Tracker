@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-02 14:01 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-03 16:44 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -16,20 +16,20 @@ _Auto-generated 2026-12-02 14:01 UTC · Sleeper league `1353605511664115712` · 
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Audric Estime | NO | #3 | Active | 23 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
-| RB | Tank Bigsby | PHI | #3 | IR | 24 | 3 |
 | RB | Seth McGowan | IND | #4 | Out | 25 | 0 |
+| RB | Tank Bigsby | PHI | #4 | IR | 24 | 3 |
 | RB | Tyrone Tracy Jr. | NYG | #5 | IR | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
-| WR | Denzel Boston | CLE | #1 | Questionable | 22 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Active | 33 | 12 |
+| WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
+| WR | Denzel Boston | CLE | #2 | Questionable | 22 | 0 |
 | WR | Jordan Watkins | SF | #4 | Questionable | 24 | 1 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
-| TE | Eli Stowers | PHI | #3 | Active | 23 | 0 |
+| TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
 | K | Cameron Dicker | LAC | #1 | Active | 26 | 4 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-02 14:01 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Samaje Perine** — [Eight trending players to stash ahead of the fantasy football playoffs](https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs)
+- **Patrick Mahomes** — [Chiefs-Rams betting preview: Give edge to defenses in Walker's return?](https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props)
 - **Josh Allen** — [Allen, Chase, Likely and more Knockout league pickups for Week 13](https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13)
 - **Samaje Perine** — [Rest-of-season rankings: Cam Ward, Blake Corum continue climb, Chase Brown falls](https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings)
 - **Josh Allen** — [2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more](https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-02 14:01 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
 - **Mike Evans** — [NFL offseason free agent and trade acquisitions that have and have not worked](https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams)
 - **Patrick Mahomes** — [What to know to set your lineup: Nix, Ward viable options if your QB is on bye](https://www.espn.com/fantasy/football/story/_/id/50531472/fantasy-football-start-sit-week-11-need-know)
-- **Tony Pollard** — [What to know to set your lineup: Nix, Ward viable options if your QB is on bye](https://www.espn.com/fantasy/football/story/_/id/50531472/fantasy-football-start-sit-week-11-need-know)
-- **Stefon Diggs** — [Which of these 15 pass catchers should you trust going forward?](https://www.espn.com/fantasy/football/story/_/id/50520521/fantasy-football-trade-value-start-sit-wr-te)
