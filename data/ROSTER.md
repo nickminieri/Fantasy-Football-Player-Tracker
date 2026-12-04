@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-04 09:05 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-04 18:14 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-04 09:05 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Mike Evans** — [Do the 49ers have the best red zone offense ever? Here's what the numbers say](https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle)
+- **Samaje Perine** — [Fantasy football last-minute pickups: Lemon, Perine among top candidates](https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13)
 - **Patrick Mahomes** — [Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams](https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford)
 - **Patrick Mahomes** — [Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD](https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights)
 - **Samaje Perine** — [Eight trending players to stash ahead of the fantasy football playoffs](https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-04 09:05 UTC · Sleeper league `1353605511664115712` · 
 - **Stefon Diggs** — [Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant](https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant)
 - **Mike Evans** — [Fantasy buzz: Who got the ball Sunday? Usage trends and role changes](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
 - **Tony Pollard** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
-- **Josh Allen** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
-- **Patrick Mahomes** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
