@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-03 16:44 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-04 09:05 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -8,10 +8,10 @@ _Auto-generated 2026-12-03 16:44 UTC · Sleeper league `1353605511664115712` · 
 | QB | Michael Penix Jr. | ATL | #1 | Active | 26 | 2 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
-| RB | James Cook III | BUF | #1 | Active | 27 | 4 |
+| RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
+| RB | James Cook III | BUF | #1 | Questionable | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
-| RB | Aaron Jones Sr. | MIN | #2 | Active | 32 | 9 |
 | RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Audric Estime | NO | #3 | Active | 23 | 2 |
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-03 16:44 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Patrick Mahomes** — [Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams](https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford)
+- **Patrick Mahomes** — [Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD](https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights)
 - **Samaje Perine** — [Eight trending players to stash ahead of the fantasy football playoffs](https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs)
 - **Patrick Mahomes** — [Chiefs-Rams betting preview: Give edge to defenses in Walker's return?](https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props)
 - **Josh Allen** — [Allen, Chase, Likely and more Knockout league pickups for Week 13](https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-03 16:44 UTC · Sleeper league `1353605511664115712` · 
 - **Tony Pollard** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
 - **Patrick Mahomes** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
-- **Mike Evans** — [NFL offseason free agent and trade acquisitions that have and have not worked](https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams)
-- **Patrick Mahomes** — [What to know to set your lineup: Nix, Ward viable options if your QB is on bye](https://www.espn.com/fantasy/football/story/_/id/50531472/fantasy-football-start-sit-week-11-need-know)
