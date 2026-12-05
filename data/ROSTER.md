@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-05 01:11 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-05 09:31 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -9,17 +9,17 @@ _Auto-generated 2026-12-05 01:11 UTC · Sleeper league `1353605511664115712` · 
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
 | RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
+| RB | Devin Singletary | NYG | #1 | Active | 29 | 7 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
-| RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Will Shipley | PHI | #2 | Active | 24 | 2 |
 | RB | Audric Estime | NO | #3 | Active | 23 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
 | RB | Seth McGowan | IND | #4 | Out | 25 | 0 |
 | RB | Tank Bigsby | PHI | #4 | IR | 24 | 3 |
-| RB | Tyrone Tracy Jr. | NYG | #5 | IR | 27 | 2 |
+| RB | Tyrone Tracy Jr. | NYG | #4 | IR | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
