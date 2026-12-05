@@ -1,19 +1,20 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-04 18:14 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-05 01:11 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
-| QB | Michael Penix Jr. | ATL | #1 | Active | 26 | 2 |
+| QB | Michael Penix Jr. | ATL | #1 | Questionable | 26 | 2 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
 | RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
-| RB | James Cook III | BUF | #1 | Questionable | 27 | 4 |
+| RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
 | RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
+| RB | Will Shipley | PHI | #2 | Active | 24 | 2 |
 | RB | Audric Estime | NO | #3 | Active | 23 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
 | RB | Seth McGowan | IND | #4 | Out | 25 | 0 |
@@ -25,7 +26,6 @@ _Auto-generated 2026-12-04 18:14 UTC · Sleeper league `1353605511664115712` · 
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Questionable | 22 | 0 |
-| WR | Jordan Watkins | SF | #4 | Questionable | 24 | 1 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
@@ -37,6 +37,7 @@ _Auto-generated 2026-12-04 18:14 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Mike Evans** — [Fantasy football Week 13 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active)
 - **Mike Evans** — [Do the 49ers have the best red zone offense ever? Here's what the numbers say](https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle)
 - **Samaje Perine** — [Fantasy football last-minute pickups: Lemon, Perine among top candidates](https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13)
 - **Patrick Mahomes** — [Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams](https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-04 18:14 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Rest-of-season rankings: Coleman surges among RBs, Taylor sinks](https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings)
 - **Stefon Diggs** — [Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant](https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant)
 - **Mike Evans** — [Fantasy buzz: Who got the ball Sunday? Usage trends and role changes](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
-- **Tony Pollard** — [Week 11 winners and losers: Cowboys put up points while Josh Allen does not](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more)
