@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-05 09:31 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-05 18:36 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -27,9 +27,9 @@ _Auto-generated 2026-12-05 09:31 UTC · Sleeper league `1353605511664115712` · 
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Questionable | 22 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
+| TE | Eli Stowers | PHI | #1 | Active | 23 | 0 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
-| TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
 | K | Cameron Dicker | LAC | #1 | Active | 26 | 4 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
