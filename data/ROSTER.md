@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-06 00:45 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-06 08:31 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -19,7 +19,7 @@ _Auto-generated 2026-12-06 00:45 UTC · Sleeper league `1353605511664115712` · 
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
 | RB | Seth McGowan | IND | #4 | Out | 25 | 0 |
 | RB | Tank Bigsby | PHI | #4 | IR | 24 | 3 |
-| RB | Tyrone Tracy Jr. | NYG | #4 | IR | 27 | 2 |
+| RB | Tyrone Tracy Jr. | NYG | #5 | IR | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
