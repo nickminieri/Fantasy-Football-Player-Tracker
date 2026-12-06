@@ -1,11 +1,11 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-06 08:31 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-06 17:39 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
-| QB | Michael Penix Jr. | ATL | #1 | Questionable | 26 | 2 |
+| QB | Michael Penix Jr. | ATL | #1 | Active | 26 | 2 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
 | RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
@@ -22,10 +22,10 @@ _Auto-generated 2026-12-06 08:31 UTC · Sleeper league `1353605511664115712` · 
 | RB | Tyrone Tracy Jr. | NYG | #5 | IR | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
+| WR | Mike Evans | SF | #1 | Active | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
-| WR | Denzel Boston | CLE | #2 | Questionable | 23 | 0 |
+| WR | Denzel Boston | CLE | #2 | Active | 23 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Eli Stowers | PHI | #1 | Active | 23 | 0 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
