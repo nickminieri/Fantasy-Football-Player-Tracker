@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-06 23:55 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-07 06:17 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-06 23:55 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Mike Evans** — [Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more)
+- **Josh Allen** — [Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots](https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots)
 - **Mike Evans** — [Fantasy football Week 13 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active)
 - **Mike Evans** — [Do the 49ers have the best red zone offense ever? Here's what the numbers say](https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle)
 - **Samaje Perine** — [Fantasy football last-minute pickups: Lemon, Perine among top candidates](https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-06 23:55 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Best bets and top prop plays for Bears-Lions, Eagles-Cowboys and Chiefs-Bills](https://www.espn.com/espn/betting/story/_/id/50415106/nfl-week-12-odds-thanksgiving-betting-preview-props)
 - **Stefon Diggs** — [Commanders and WR Brandon Aiyuk: What to expect, his fit and fantasy impact](https://www.espn.com/nfl/story/_/id/50587341/brandon-aiyuk-commanders-questions)
 - **Josh Allen** — [Rest-of-season rankings: Coleman surges among RBs, Taylor sinks](https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings)
-- **Stefon Diggs** — [Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant](https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant)
-- **Mike Evans** — [Fantasy buzz: Who got the ball Sunday? Usage trends and role changes](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
