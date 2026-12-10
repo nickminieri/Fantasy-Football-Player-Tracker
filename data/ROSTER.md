@@ -1,13 +1,13 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-09 18:13 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-10 07:47 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
-| QB | Michael Penix Jr. | ATL | #2 | IR | 26 | 2 |
+| QB | Michael Penix Jr. | ATL | #3 | IR | 26 | 2 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
@@ -15,28 +15,29 @@ _Auto-generated 2026-12-09 18:13 UTC · Sleeper league `1353605511664115712` · 
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
 | RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
+| RB | Seth McGowan | IND | #2 | Questionable | 25 | 0 |
 | RB | Will Shipley | PHI | #2 | Active | 24 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
-| RB | Seth McGowan | IND | #3 | Questionable | 25 | 0 |
 | RB | Tank Bigsby | PHI | #4 | IR | 24 | 3 |
 | RB | Tyrone Tracy Jr. | NYG | #5 | IR | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Active | 33 | 12 |
+| WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Questionable | 23 | 0 |
-| WR | Jaylin Noel | HOU | #7 | IR | 24 | 1 |
-| TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
+| WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
+| TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
 | TE | Eli Stowers | PHI | #3 | Active | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
-| K | Cameron Dicker | LAC | #1 | Active | 26 | 4 |
+| K | Chase McLaughlin | TB | #1 | Active | 30 | 7 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
 | DEF | Denver Broncos | DEN | — | Active | — | — |
 
 ## Recent News
 
+- **Stefon Diggs** — [Washington Commanders' offensive struggles becoming a concern as playoff hopes fade](https://www.espn.com/nfl/story/_/id/50734062/commanders-offense-jayden-daniels-concern-playoffs)
 - **Josh Allen** — [What's going on with Josh Allen? And can the Bills' QB return to MVP form?](https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production)
 - **Josh Allen** — [Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott](https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys)
 - **Tony Pollard** — [Cook, Smith-Njigba, Hubbard and more Knockout league pickups for Week 14](https://www.espn.com/fantasy/football/story/_/id/50721413/2026-fantasy-football-knockout-leagues-pickups-week-14)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-09 18:13 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Bills edge Chiefs with last-second FG in low-scoring battle](https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving)
-- **Patrick Mahomes** — [Bills edge Chiefs with last-second FG in low-scoring battle](https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving)
