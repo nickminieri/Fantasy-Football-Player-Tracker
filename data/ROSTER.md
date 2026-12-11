@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-10 07:47 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-11 01:04 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,9 @@ _Auto-generated 2026-12-10 07:47 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
+- **Patrick Mahomes** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
+- **Patrick Mahomes** — [How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack](https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury)
 - **Stefon Diggs** — [Washington Commanders' offensive struggles becoming a concern as playoff hopes fade](https://www.espn.com/nfl/story/_/id/50734062/commanders-offense-jayden-daniels-concern-playoffs)
 - **Josh Allen** — [What's going on with Josh Allen? And can the Bills' QB return to MVP form?](https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production)
 - **Josh Allen** — [Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott](https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys)
@@ -59,6 +62,3 @@ _Auto-generated 2026-12-10 07:47 UTC · Sleeper league `1353605511664115712` · 
 - **Stefon Diggs** — [Improved defense lies at heart of Commanders' surge](https://www.espn.com/nfl/story/_/id/50657594/commanders-nfc-east-contenders-reasons-defense-daniels)
 - **Stefon Diggs** — [Fantasy football buzz: Hubbard, Coker shine as Carolina's offense comes alive](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
 - **Samaje Perine** — [Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13)
-- **Patrick Mahomes** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
-- **Josh Allen** — [Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more)
-- **Josh Allen** — [Bills edge Chiefs with last-second FG in low-scoring battle](https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving)
