@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-14 05:12 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-14 23:07 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -22,11 +22,11 @@ _Auto-generated 2026-12-14 05:12 UTC · Sleeper league `1353605511664115712` · 
 | RB | Tyrone Tracy Jr. | NYG | #4 | Active | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Active | 33 | 12 |
+| WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Out | 23 | 0 |
-| WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
+| WR | Jaylin Noel | HOU | #7 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
 | TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
@@ -37,6 +37,9 @@ _Auto-generated 2026-12-14 05:12 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more)
+- **Josh Allen** — ['Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers](https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers)
+- **Tony Pollard** — [Fantasy football buzz: Who got the ball in Week 14?](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
 - **Patrick Mahomes** — [Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes](https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes)
 - **Mike Evans** — [Fantasy football Week 14 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)
 - **Josh Allen** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
@@ -59,6 +62,3 @@ _Auto-generated 2026-12-14 05:12 UTC · Sleeper league `1353605511664115712` · 
 - **Samaje Perine** — [Eight trending players to stash ahead of the fantasy football playoffs](https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs)
 - **Patrick Mahomes** — [Chiefs-Rams betting preview: Give edge to defenses in Walker's return?](https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props)
 - **Josh Allen** — [Allen, Chase, Likely and more Knockout league pickups for Week 13](https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13)
-- **Samaje Perine** — [Rest-of-season rankings: Cam Ward, Blake Corum continue climb, Chase Brown falls](https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings)
-- **Josh Allen** — [2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more](https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach)
-- **Stefon Diggs** — [Improved defense lies at heart of Commanders' surge](https://www.espn.com/nfl/story/_/id/50657594/commanders-nfc-east-contenders-reasons-defense-daniels)
