@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-15 16:55 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-16 07:51 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -17,8 +17,8 @@ _Auto-generated 2026-12-15 16:55 UTC · Sleeper league `1353605511664115712` · 
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Will Shipley | PHI | #2 | Active | 24 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
+| RB | Tank Bigsby | PHI | #3 | Active | 24 | 3 |
 | RB | Seth McGowan | IND | #4 | Out | 25 | 0 |
-| RB | Tank Bigsby | PHI | #4 | Active | 24 | 3 |
 | RB | Tyrone Tracy Jr. | NYG | #4 | Active | 27 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
@@ -26,7 +26,7 @@ _Auto-generated 2026-12-15 16:55 UTC · Sleeper league `1353605511664115712` · 
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Out | 23 | 0 |
-| WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
+| WR | Jaylin Noel | HOU | #7 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
 | TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-15 16:55 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Mike Evans** — [Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs](https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl)
+- **Josh Allen** — [Jaxon Smith-Njigba is the most common player on fantasy football playoff teams](https://www.espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams)
 - **Josh Allen** — [Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — ['Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers](https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers)
 - **Tony Pollard** — [Fantasy football buzz: Who got the ball in Week 14?](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-15 16:55 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams](https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford)
 - **Patrick Mahomes** — [Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD](https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights)
 - **Samaje Perine** — [Eight trending players to stash ahead of the fantasy football playoffs](https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs)
-- **Patrick Mahomes** — [Chiefs-Rams betting preview: Give edge to defenses in Walker's return?](https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props)
-- **Josh Allen** — [Allen, Chase, Likely and more Knockout league pickups for Week 13](https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13)
