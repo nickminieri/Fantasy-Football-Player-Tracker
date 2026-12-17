@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-16 18:38 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-17 00:43 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -10,7 +10,7 @@ _Auto-generated 2026-12-16 18:38 UTC · Sleeper league `1353605511664115712` · 
 | QB | Michael Penix Jr. | ATL | #3 | IR | 26 | 2 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
-| RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
+| RB | Tony Pollard | TEN | #1 | Questionable | 29 | 7 |
 | RB | Aaron Jones Sr. | MIN | #2 | Active | 32 | 9 |
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
 | RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
@@ -24,10 +24,10 @@ _Auto-generated 2026-12-16 18:38 UTC · Sleeper league `1353605511664115712` · 
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
-| WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
+| WR | Zay Flowers | BAL | #1 | Questionable | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Questionable | 23 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
-| TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
+| TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
 | TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
