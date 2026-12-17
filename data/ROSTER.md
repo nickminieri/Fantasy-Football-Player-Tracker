@@ -1,20 +1,20 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-17 18:53 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-17 22:39 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
-| QB | Patrick Mahomes | KC | #1 | Questionable | 31 | 9 |
+| QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
 | QB | Michael Penix Jr. | ATL | #3 | IR | 26 | 2 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
-| RB | Tony Pollard | TEN | #1 | Questionable | 29 | 7 |
+| RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
 | RB | Aaron Jones Sr. | MIN | #2 | Active | 32 | 9 |
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
-| RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
-| RB | Seth McGowan | IND | #2 | Questionable | 25 | 0 |
+| RB | Samaje Perine | CIN | #2 | Questionable | 31 | 9 |
+| RB | Seth McGowan | IND | #2 | Active | 25 | 0 |
 | RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
 | RB | Will Shipley | PHI | #2 | Active | 24 | 2 |
 | RB | Devin Singletary | NYG | #3 | Active | 29 | 7 |
@@ -37,6 +37,7 @@ _Auto-generated 2026-12-17 18:53 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Patrick Mahomes** — [Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)
 - **Mike Evans** — [Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs](https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl)
 - **Josh Allen** — [Jaxon Smith-Njigba is the most common player on fantasy football playoff teams](https://www.espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams)
 - **Josh Allen** — [Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-17 18:53 UTC · Sleeper league `1353605511664115712` · 
 - **Samaje Perine** — [Fantasy football last-minute pickups: Lemon, Perine among top candidates](https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13)
 - **Patrick Mahomes** — [Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams](https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford)
 - **Patrick Mahomes** — [Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD](https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights)
-- **Samaje Perine** — [Eight trending players to stash ahead of the fantasy football playoffs](https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs)
