@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-17 06:52 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-17 13:58 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -13,13 +13,13 @@ _Auto-generated 2026-12-17 06:52 UTC · Sleeper league `1353605511664115712` · 
 | RB | Tony Pollard | TEN | #1 | Questionable | 29 | 7 |
 | RB | Aaron Jones Sr. | MIN | #2 | Active | 32 | 9 |
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
-| RB | Devin Singletary | NYG | #2 | Active | 29 | 7 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
+| RB | Seth McGowan | IND | #2 | Questionable | 25 | 0 |
+| RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
 | RB | Will Shipley | PHI | #2 | Active | 24 | 2 |
+| RB | Devin Singletary | NYG | #3 | Active | 29 | 7 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
-| RB | Seth McGowan | IND | #4 | Questionable | 25 | 0 |
-| RB | Tank Bigsby | PHI | #4 | Active | 24 | 3 |
-| RB | Tyrone Tracy Jr. | NYG | #4 | Active | 27 | 2 |
+| RB | Tank Bigsby | PHI | #3 | Active | 24 | 3 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
@@ -29,7 +29,7 @@ _Auto-generated 2026-12-17 06:52 UTC · Sleeper league `1353605511664115712` · 
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
-| TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
+| TE | Eli Stowers | PHI | #3 | Active | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
 | K | Chase McLaughlin | TB | #1 | Active | 30 | 7 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
