@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-18 19:28 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-18 22:59 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -24,7 +24,7 @@ _Auto-generated 2026-12-18 19:28 UTC · Sleeper league `1353605511664115712` · 
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Out | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
-| WR | Zay Flowers | BAL | #1 | Questionable | 26 | 3 |
+| WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Questionable | 23 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
@@ -37,6 +37,9 @@ _Auto-generated 2026-12-18 19:28 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Tony Pollard** — [Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine](https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine)
+- **Samaje Perine** — [Bengals RB Samaje Perine questionable with hip injury](https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury)
+- **Mike Evans** — [49ers' Mike Evans, Deebo Samuel likely not out long term](https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term)
 - **Mike Evans** — [Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue](https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers)
 - **Patrick Mahomes** — [Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)
 - **Mike Evans** — [Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs](https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl)
@@ -59,6 +62,3 @@ _Auto-generated 2026-12-18 19:28 UTC · Sleeper league `1353605511664115712` · 
 - **Mike Evans** — [Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots](https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots)
 - **Mike Evans** — [Fantasy football Week 13 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active)
-- **Mike Evans** — [Do the 49ers have the best red zone offense ever? Here's what the numbers say](https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle)
-- **Samaje Perine** — [Fantasy football last-minute pickups: Lemon, Perine among top candidates](https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13)
-- **Patrick Mahomes** — [Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams](https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford)
