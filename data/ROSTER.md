@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-18 01:56 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-18 07:47 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -22,7 +22,7 @@ _Auto-generated 2026-12-18 01:56 UTC · Sleeper league `1353605511664115712` · 
 | RB | Tank Bigsby | PHI | #3 | Active | 24 | 3 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Active | 33 | 12 |
+| WR | Mike Evans | SF | #1 | Out | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Questionable | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Questionable | 23 | 0 |
@@ -37,6 +37,7 @@ _Auto-generated 2026-12-18 01:56 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Mike Evans** — [Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue](https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers)
 - **Patrick Mahomes** — [Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)
 - **Mike Evans** — [Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs](https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl)
 - **Josh Allen** — [Jaxon Smith-Njigba is the most common player on fantasy football playoff teams](https://www.espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-18 01:56 UTC · Sleeper league `1353605511664115712` · 
 - **Mike Evans** — [Do the 49ers have the best red zone offense ever? Here's what the numbers say](https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle)
 - **Samaje Perine** — [Fantasy football last-minute pickups: Lemon, Perine among top candidates](https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13)
 - **Patrick Mahomes** — [Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams](https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford)
-- **Patrick Mahomes** — [Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD](https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights)
