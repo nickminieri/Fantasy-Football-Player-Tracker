@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-18 14:40 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-18 19:28 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -29,7 +29,7 @@ _Auto-generated 2026-12-18 14:40 UTC · Sleeper league `1353605511664115712` · 
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
 | TE | Eli Stowers | PHI | #1 | Active | 23 | 0 |
-| TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
+| TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
