@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-19 13:50 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-19 18:05 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-19 13:50 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
+- **Patrick Mahomes** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
 - **Samaje Perine** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
 - **Patrick Mahomes** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
 - **Tony Pollard** — [Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine](https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-19 13:50 UTC · Sleeper league `1353605511664115712` · 
 - **Tony Pollard** — [Cook, Smith-Njigba, Hubbard and more Knockout league pickups for Week 14](https://www.espn.com/fantasy/football/story/_/id/50721413/2026-fantasy-football-knockout-leagues-pickups-week-14)
 - **Aaron Jones Sr.** — [Fantasy football buzz: Who got the ball on Sunday?](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
 - **Samaje Perine** — [Fantasy football pickups: Get some RB insurance? Can you trust Sanders, Bryant?](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14)
-- **Devin Singletary** — [Fantasy football pickups: Get some RB insurance? Can you trust Sanders, Bryant?](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14)
-- **Mike Evans** — [Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more)
