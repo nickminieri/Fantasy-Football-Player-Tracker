@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-18 22:59 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-19 01:58 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-18 22:59 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Samaje Perine** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
+- **Patrick Mahomes** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
 - **Tony Pollard** — [Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine](https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine)
 - **Samaje Perine** — [Bengals RB Samaje Perine questionable with hip injury](https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury)
 - **Mike Evans** — [49ers' Mike Evans, Deebo Samuel likely not out long term](https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-18 22:59 UTC · Sleeper league `1353605511664115712` · 
 - **Samaje Perine** — [Fantasy football pickups: Get some RB insurance? Can you trust Sanders, Bryant?](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14)
 - **Devin Singletary** — [Fantasy football pickups: Get some RB insurance? Can you trust Sanders, Bryant?](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14)
 - **Mike Evans** — [Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more)
-- **Josh Allen** — [Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots](https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots)
-- **Mike Evans** — [Fantasy football Week 13 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active)
