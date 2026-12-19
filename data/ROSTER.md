@@ -1,12 +1,12 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-19 07:40 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-19 13:50 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
+| QB | Malik Willis | MIA | #1 | IR | 27 | 4 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
-| QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
 | QB | Michael Penix Jr. | ATL | #3 | IR | 26 | 2 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
