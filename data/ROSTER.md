@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-20 23:45 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-21 03:58 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,7 @@ _Auto-generated 2026-12-20 23:45 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East](https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams)
 - **Josh Allen** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
 - **Patrick Mahomes** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-20 23:45 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [What's going on with Josh Allen? And can the Bills' QB return to MVP form?](https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production)
 - **Josh Allen** — [Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott](https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys)
 - **Tony Pollard** — [Cook, Smith-Njigba, Hubbard and more Knockout league pickups for Week 14](https://www.espn.com/fantasy/football/story/_/id/50721413/2026-fantasy-football-knockout-leagues-pickups-week-14)
-- **Aaron Jones Sr.** — [Fantasy football buzz: Who got the ball on Sunday?](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
