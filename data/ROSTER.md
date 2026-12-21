@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-21 03:58 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-21 11:39 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,8 @@ _Auto-generated 2026-12-21 03:58 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Patrick Mahomes** — [How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it](https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates)
+- **Patrick Mahomes** — [Patriots-Chiefs betting preview: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props)
 - **Josh Allen** — [Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East](https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams)
 - **Josh Allen** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-21 03:58 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack](https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury)
 - **Stefon Diggs** — [Washington Commanders' offensive struggles becoming a concern as playoff hopes fade](https://www.espn.com/nfl/story/_/id/50734062/commanders-offense-jayden-daniels-concern-playoffs)
 - **Josh Allen** — [What's going on with Josh Allen? And can the Bills' QB return to MVP form?](https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production)
-- **Josh Allen** — [Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott](https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys)
-- **Tony Pollard** — [Cook, Smith-Njigba, Hubbard and more Knockout league pickups for Week 14](https://www.espn.com/fantasy/football/story/_/id/50721413/2026-fantasy-football-knockout-leagues-pickups-week-14)
