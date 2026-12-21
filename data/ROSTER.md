@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-21 11:39 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-21 20:47 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -26,7 +26,7 @@ _Auto-generated 2026-12-21 11:39 UTC · Sleeper league `1353605511664115712` · 
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Active | 23 | 0 |
-| WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
+| WR | Jaylin Noel | HOU | #7 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
 | TE | Eli Stowers | PHI | #1 | Active | 23 | 0 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
@@ -37,6 +37,7 @@ _Auto-generated 2026-12-21 11:39 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Samaje Perine** — [Fantasy football pickups: Mendoza, Wilson lead the way for Week 16](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16)
 - **Patrick Mahomes** — [How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it](https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates)
 - **Patrick Mahomes** — [Patriots-Chiefs betting preview: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props)
 - **Josh Allen** — [Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-21 11:39 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
 - **Patrick Mahomes** — [How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack](https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury)
 - **Stefon Diggs** — [Washington Commanders' offensive struggles becoming a concern as playoff hopes fade](https://www.espn.com/nfl/story/_/id/50734062/commanders-offense-jayden-daniels-concern-playoffs)
-- **Josh Allen** — [What's going on with Josh Allen? And can the Bills' QB return to MVP form?](https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production)
