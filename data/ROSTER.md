@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-22 09:50 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-22 17:23 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -8,35 +8,37 @@ _Auto-generated 2026-12-22 09:50 UTC · Sleeper league `1353605511664115712` · 
 | QB | Malik Willis | MIA | #1 | Active | 27 | 4 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Michael Penix Jr. | ATL | #3 | IR | 26 | 2 |
+| RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
-| RB | Aaron Jones Sr. | MIN | #2 | Active | 32 | 9 |
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Seth McGowan | IND | #2 | Active | 25 | 0 |
+| RB | Tank Bigsby | PHI | #2 | Active | 24 | 3 |
 | RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
-| RB | Will Shipley | PHI | #2 | Questionable | 24 | 2 |
 | RB | Devin Singletary | NYG | #3 | Active | 29 | 7 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
-| RB | Tank Bigsby | PHI | #3 | Active | 24 | 3 |
+| RB | Will Shipley | PHI | #3 | Questionable | 24 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
+| WR | Denzel Boston | CLE | #1 | Active | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Out | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
-| WR | Denzel Boston | CLE | #2 | Active | 23 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
-| TE | Eli Stowers | PHI | #1 | Questionable | 23 | 0 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
+| TE | Eli Stowers | PHI | #3 | Questionable | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
 | DEF | Denver Broncos | DEN | — | Active | — | — |
 
 ## Recent News
 
+- **Patrick Mahomes** — [Chris Jones: Super Bowl 'far-fetched' for Chiefs after another close loss](https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats)
+- **Samaje Perine** — [Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)
 - **Patrick Mahomes** — [Patriots shock Chiefs with late TD, improve playoff chances](https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf)
 - **Samaje Perine** — [Fantasy football pickups: Mendoza, Wilson lead the way for Week 16](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16)
 - **Patrick Mahomes** — [How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it](https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates)
@@ -60,5 +62,3 @@ _Auto-generated 2026-12-22 09:50 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes](https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes)
 - **Mike Evans** — [Fantasy football Week 14 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)
 - **Josh Allen** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
-- **Patrick Mahomes** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
-- **Patrick Mahomes** — [How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack](https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury)
