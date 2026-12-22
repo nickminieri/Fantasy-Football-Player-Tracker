@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-22 02:32 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-22 09:50 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -37,6 +37,7 @@ _Auto-generated 2026-12-22 02:32 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Patrick Mahomes** — [Patriots shock Chiefs with late TD, improve playoff chances](https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf)
 - **Samaje Perine** — [Fantasy football pickups: Mendoza, Wilson lead the way for Week 16](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16)
 - **Patrick Mahomes** — [How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it](https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates)
 - **Patrick Mahomes** — [Patriots-Chiefs betting preview: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-22 02:32 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
 - **Patrick Mahomes** — [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit)
 - **Patrick Mahomes** — [How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack](https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury)
-- **Stefon Diggs** — [Washington Commanders' offensive struggles becoming a concern as playoff hopes fade](https://www.espn.com/nfl/story/_/id/50734062/commanders-offense-jayden-daniels-concern-playoffs)
