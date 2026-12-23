@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-23 09:33 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-23 17:00 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -36,6 +36,8 @@ _Auto-generated 2026-12-23 09:33 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype](https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed)
+- **Tony Pollard** — [Fantasy football matchup ranks: Tucker in favorable spot; Corum faces tough test](https://www.espn.com/fantasy/football/story/_/id/50861209/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te)
 - **Josh Allen** — [Knockout league pickups for Week 16-17: Ranking the best players for the final weeks](https://www.espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17)
 - **Tony Pollard** — [Knockout league pickups for Week 16-17: Ranking the best players for the final weeks](https://www.espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17)
 - **Patrick Mahomes** — [Chris Jones: Super Bowl 'far-fetched' for Chiefs after another close loss](https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats)
@@ -59,5 +61,3 @@ _Auto-generated 2026-12-23 09:33 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Jaxon Smith-Njigba is the most common player on fantasy football playoff teams](https://www.espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams)
 - **Josh Allen** — [Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — ['Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers](https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers)
-- **Tony Pollard** — [Fantasy football buzz: Who got the ball in Week 14?](https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis)
-- **Patrick Mahomes** — [Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes](https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes)
