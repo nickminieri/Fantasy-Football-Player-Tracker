@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-23 02:42 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-23 09:33 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -21,7 +21,7 @@ _Auto-generated 2026-12-23 02:42 UTC · Sleeper league `1353605511664115712` · 
 | RB | Will Shipley | PHI | #3 | Questionable | 24 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Out | 33 | 12 |
+| WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Active | 23 | 0 |
@@ -32,7 +32,7 @@ _Auto-generated 2026-12-23 02:42 UTC · Sleeper league `1353605511664115712` · 
 | TE | Eli Stowers | PHI | #3 | Questionable | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
-| DEF | Denver Broncos | DEN | — | Active | — | — |
+| DEF | New Orleans Saints | NO | — | Active | — | — |
 
 ## Recent News
 
