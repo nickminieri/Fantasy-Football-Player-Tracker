@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-22 22:16 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-23 02:42 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -13,7 +13,7 @@ _Auto-generated 2026-12-22 22:16 UTC · Sleeper league `1353605511664115712` · 
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
-| RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
+| RB | Samaje Perine | CIN | #2 | Questionable | 31 | 9 |
 | RB | Seth McGowan | IND | #2 | Active | 25 | 0 |
 | RB | Tank Bigsby | PHI | #2 | Active | 24 | 3 |
 | RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
@@ -22,7 +22,7 @@ _Auto-generated 2026-12-22 22:16 UTC · Sleeper league `1353605511664115712` · 
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Out | 33 | 12 |
-| WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
+| WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Denzel Boston | CLE | #2 | Active | 23 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
