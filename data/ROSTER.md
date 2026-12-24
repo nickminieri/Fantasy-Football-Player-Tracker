@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-24 17:00 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-24 22:05 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -8,13 +8,13 @@ _Auto-generated 2026-12-24 17:00 UTC · Sleeper league `1353605511664115712` · 
 | QB | Malik Willis | MIA | #1 | Active | 27 | 4 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Michael Penix Jr. | ATL | #2 | IR | 26 | 2 |
-| RB | Aaron Jones Sr. | MIN | #1 | Questionable | 32 | 9 |
+| RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tank Bigsby | PHI | #1 | Active | 24 | 3 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
-| RB | Samaje Perine | CIN | #2 | Questionable | 31 | 9 |
+| RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Seth McGowan | IND | #2 | Active | 25 | 0 |
 | RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
@@ -23,9 +23,9 @@ _Auto-generated 2026-12-24 17:00 UTC · Sleeper league `1353605511664115712` · 
 | WR | Denzel Boston | CLE | #1 | Active | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
-| WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
+| WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
-| WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
+| WR | Jaylin Noel | HOU | #7 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
@@ -36,6 +36,8 @@ _Auto-generated 2026-12-24 17:00 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Best bets and top prop plays for Bills-Broncos on Christmas Day](https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets)
+- **Tony Pollard** — [Who will find the end zone? Top predicted TD scorers for Week 16](https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions)
 - **Josh Allen** — [Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype](https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed)
 - **Tony Pollard** — [Fantasy football matchup ranks: Tucker in favorable spot; Corum faces tough test](https://www.espn.com/fantasy/football/story/_/id/50861209/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te)
 - **Josh Allen** — [Knockout league pickups for Week 16-17: Ranking the best players for the final weeks](https://www.espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17)
@@ -59,5 +61,3 @@ _Auto-generated 2026-12-24 17:00 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)
 - **Mike Evans** — [Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs](https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl)
 - **Josh Allen** — [Jaxon Smith-Njigba is the most common player on fantasy football playoff teams](https://www.espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams)
-- **Josh Allen** — [Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more)
-- **Josh Allen** — ['Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers](https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers)
