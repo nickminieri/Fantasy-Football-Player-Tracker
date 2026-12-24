@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-24 09:50 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-24 17:00 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -20,11 +20,11 @@ _Auto-generated 2026-12-24 09:50 UTC · Sleeper league `1353605511664115712` · 
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
 | RB | Will Shipley | PHI | #5 | Out | 24 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
+| WR | Denzel Boston | CLE | #1 | Active | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
-| WR | Denzel Boston | CLE | #2 | Active | 23 | 0 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
