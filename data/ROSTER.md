@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-25 09:53 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-25 17:03 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -36,6 +36,7 @@ _Auto-generated 2026-12-25 09:53 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Patrick Mahomes** — [NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big](https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents)
 - **Josh Allen** — [Best bets and top prop plays for Bills-Broncos on Christmas Day](https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets)
 - **Tony Pollard** — [Who will find the end zone? Top predicted TD scorers for Week 16](https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions)
 - **Josh Allen** — [Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype](https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed)
@@ -60,4 +61,3 @@ _Auto-generated 2026-12-25 09:53 UTC · Sleeper league `1353605511664115712` · 
 - **Mike Evans** — [Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue](https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers)
 - **Patrick Mahomes** — [Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)
 - **Mike Evans** — [Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs](https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl)
-- **Josh Allen** — [Jaxon Smith-Njigba is the most common player on fantasy football playoff teams](https://www.espn.com/fantasy/football/story/_/id/50792654/most-common-players-fantasy-football-playoff-teams)
