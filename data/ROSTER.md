@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-26 02:29 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-26 08:57 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -36,6 +36,7 @@ _Auto-generated 2026-12-26 02:29 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Bills' DJ Moore returns from injury scare to catch game-winning TD](https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td)
 - **Josh Allen** — [Bills clear path to No. 1 seed with thrilling win over Broncos](https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed)
 - **Mike Evans** — [Receivers Evans, Samuel among four 49ers ruled out Sunday](https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday)
 - **Patrick Mahomes** — [NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big](https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents)
@@ -60,4 +61,3 @@ _Auto-generated 2026-12-26 02:29 UTC · Sleeper league `1353605511664115712` · 
 - **Tony Pollard** — [Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine](https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine)
 - **Samaje Perine** — [Bengals RB Samaje Perine questionable with hip injury](https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury)
 - **Mike Evans** — [49ers' Mike Evans, Deebo Samuel likely not out long term](https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term)
-- **Mike Evans** — [Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue](https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers)
