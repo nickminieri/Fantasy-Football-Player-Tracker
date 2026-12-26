@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-25 22:02 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-26 02:29 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -22,9 +22,9 @@ _Auto-generated 2026-12-25 22:02 UTC · Sleeper league `1353605511664115712` · 
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Denzel Boston | CLE | #1 | Active | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Mike Evans | SF | #1 | Out | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
+| WR | Mike Evans | SF | #6 | Out | 33 | 12 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
@@ -36,6 +36,7 @@ _Auto-generated 2026-12-25 22:02 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Bills clear path to No. 1 seed with thrilling win over Broncos](https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed)
 - **Mike Evans** — [Receivers Evans, Samuel among four 49ers ruled out Sunday](https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday)
 - **Patrick Mahomes** — [NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big](https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents)
 - **Josh Allen** — [Best bets and top prop plays for Bills-Broncos on Christmas Day](https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets)
@@ -60,4 +61,3 @@ _Auto-generated 2026-12-25 22:02 UTC · Sleeper league `1353605511664115712` · 
 - **Samaje Perine** — [Bengals RB Samaje Perine questionable with hip injury](https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury)
 - **Mike Evans** — [49ers' Mike Evans, Deebo Samuel likely not out long term](https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term)
 - **Mike Evans** — [Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue](https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers)
-- **Patrick Mahomes** — [Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)
