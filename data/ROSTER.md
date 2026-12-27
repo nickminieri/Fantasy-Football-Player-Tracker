@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-27 02:42 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-27 09:49 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -36,6 +36,7 @@ _Auto-generated 2026-12-27 02:42 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Samaje Perine** — [Samaje Perine sparks Bengals' win with career performance](https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance)
 - **Samaje Perine** — [Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1](https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1)
 - **Josh Allen** — [Bills' DJ Moore returns from injury scare to catch game-winning TD](https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td)
 - **Josh Allen** — [Bills clear path to No. 1 seed with thrilling win over Broncos](https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed)
@@ -60,4 +61,3 @@ _Auto-generated 2026-12-27 02:42 UTC · Sleeper league `1353605511664115712` · 
 - **Samaje Perine** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
 - **Patrick Mahomes** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
 - **Tony Pollard** — [Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine](https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine)
-- **Samaje Perine** — [Bengals RB Samaje Perine questionable with hip injury](https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury)
