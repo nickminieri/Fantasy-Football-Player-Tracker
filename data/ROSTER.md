@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-27 09:49 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-27 16:47 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
