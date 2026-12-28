@@ -1,11 +1,11 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-28 08:43 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-28 19:44 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
-| QB | Malik Willis | MIA | #1 | Active | 27 | 4 |
+| QB | Malik Willis | MIA | #1 | Questionable | 27 | 4 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Michael Penix Jr. | ATL | #3 | IR | 26 | 2 |
 | RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
@@ -36,6 +36,7 @@ _Auto-generated 2026-12-28 08:43 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Samaje Perine** — [Fantasy football pickups: Jordyn Tyson, Justice Hill lead the way for Week 17](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50900727/fantasy-football-waivers-free-agent-pickups-nfl-week-17)
 - **Samaje Perine** — [Fantasy winners and losers: Perine, JSN lead the way; CMC, Purdy, McBride flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50893066/nfl-week-16-fantasy-football-winners-losers-injuries-rankings-more)
 - **Samaje Perine** — [Samaje Perine sparks Bengals' win with career performance](https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance)
 - **Samaje Perine** — [Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1](https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1)
@@ -60,4 +61,3 @@ _Auto-generated 2026-12-28 08:43 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
 - **Patrick Mahomes** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
 - **Samaje Perine** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
-- **Patrick Mahomes** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
