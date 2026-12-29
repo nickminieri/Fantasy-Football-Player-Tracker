@@ -1,17 +1,17 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-28 19:44 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-29 02:45 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
-| QB | Malik Willis | MIA | #1 | Questionable | 27 | 4 |
+| QB | Malik Willis | MIA | #1 | Out | 27 | 4 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
 | QB | Michael Penix Jr. | ATL | #3 | IR | 26 | 2 |
 | RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
-| RB | Samaje Perine | CIN | #1 | Active | 31 | 9 |
+| RB | Samaje Perine | CIN | #1 | Questionable | 31 | 9 |
 | RB | Tank Bigsby | PHI | #1 | Active | 24 | 3 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
 | RB | Audric Estime | NO | #2 | Active | 23 | 2 |
