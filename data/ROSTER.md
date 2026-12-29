@@ -1,12 +1,12 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-29 18:12 UTC · Sleeper league `1353605511664115712` · 29 players_
+_Auto-generated 2026-12-29 23:51 UTC · Sleeper league `1353605511664115712` · 29 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
 | QB | Josh Allen | BUF | #1 | Active | 30 | 8 |
 | QB | Patrick Mahomes | KC | #1 | Active | 31 | 9 |
-| QB | Malik Willis | MIA | #2 | Out | 27 | 4 |
+| QB | Malik Willis | MIA | #2 | IR | 27 | 4 |
 | QB | Michael Penix Jr. | ATL | #2 | IR | 26 | 2 |
 | RB | Aaron Jones Sr. | MIN | #1 | Active | 32 | 9 |
 | RB | James Cook III | BUF | #1 | Active | 27 | 4 |
@@ -23,7 +23,7 @@ _Auto-generated 2026-12-29 18:12 UTC · Sleeper league `1353605511664115712` · 
 | WR | Denzel Boston | CLE | #1 | Questionable | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Questionable | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Out | 33 | 12 |
-| WR | Stefon Diggs | WAS | #1 | Active | 33 | 11 |
+| WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Cade Otton | TB | #1 | Active | 27 | 4 |
@@ -36,6 +36,7 @@ _Auto-generated 2026-12-29 18:12 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Gibbs, Hubbard among most common players on rosters of fantasy football finalists](https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team)
 - **Samaje Perine** — [Fantasy football pickups: Jordyn Tyson, Justice Hill lead the way for Week 17](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50900727/fantasy-football-waivers-free-agent-pickups-nfl-week-17)
 - **Samaje Perine** — [Fantasy winners and losers: Perine, JSN lead the way; CMC, Purdy, McBride flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50893066/nfl-week-16-fantasy-football-winners-losers-injuries-rankings-more)
 - **Samaje Perine** — [Samaje Perine sparks Bengals' win with career performance](https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance)
@@ -60,4 +61,3 @@ _Auto-generated 2026-12-29 18:12 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East](https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams)
 - **Josh Allen** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
 - **Patrick Mahomes** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
-- **Samaje Perine** — [Fantasy football Week 15 inactives: Who's in and who's out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active)
