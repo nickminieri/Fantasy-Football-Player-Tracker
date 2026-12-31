@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-30 20:02 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-31 01:13 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -13,8 +13,8 @@ _Auto-generated 2026-12-30 20:02 UTC · Sleeper league `1353605511664115712` · 
 | RB | Jaylen Warren | PIT | #1 | Active | 28 | 4 |
 | RB | Tank Bigsby | PHI | #1 | Active | 24 | 3 |
 | RB | Tony Pollard | TEN | #1 | Active | 29 | 7 |
-| RB | Audric Estime | NO | #2 | Active | 23 | 2 |
-| RB | Samaje Perine | CIN | #2 | Questionable | 31 | 9 |
+| RB | Audric Estime | NO | #2 | Questionable | 23 | 2 |
+| RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Seth McGowan | IND | #2 | Active | 25 | 0 |
 | RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
 | RB | Will Shipley | PHI | #2 | Questionable | 24 | 2 |
@@ -27,11 +27,11 @@ _Auto-generated 2026-12-30 20:02 UTC · Sleeper league `1353605511664115712` · 
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Mack Hollins | NE | #2 | Active | 33 | 9 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
-| TE | Cade Otton | TB | #1 | Active | 27 | 4 |
-| TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
+| TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
 | TE | Eli Stowers | PHI | #2 | Active | 23 | 0 |
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
+| K | Cameron Dicker | LAC | #1 | Active | 26 | 4 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
 | DEF | New Orleans Saints | NO | — | Active | — | — |
 
