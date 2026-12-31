@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-31 08:19 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-31 16:37 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -17,15 +17,15 @@ _Auto-generated 2026-12-31 08:19 UTC · Sleeper league `1353605511664115712` · 
 | RB | Samaje Perine | CIN | #2 | Active | 31 | 9 |
 | RB | Seth McGowan | IND | #2 | Active | 25 | 0 |
 | RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
-| RB | Will Shipley | PHI | #2 | Questionable | 24 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
+| RB | Will Shipley | PHI | #3 | Questionable | 24 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Denzel Boston | CLE | #1 | Active | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
+| WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Mack Hollins | NE | #2 | Active | 33 | 9 |
-| WR | Mike Evans | SF | #2 | Questionable | 33 | 12 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
@@ -37,6 +37,7 @@ _Auto-generated 2026-12-31 08:19 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Patrick Mahomes** — [Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026](https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics)
 - **Josh Allen** — [Gibbs, Hubbard among most common players on rosters of fantasy football finalists](https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team)
 - **Samaje Perine** — [Fantasy football pickups: Jordyn Tyson, Justice Hill lead the way for Week 17](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50900727/fantasy-football-waivers-free-agent-pickups-nfl-week-17)
 - **Samaje Perine** — [Fantasy winners and losers: Perine, JSN lead the way; CMC, Purdy, McBride flop](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50893066/nfl-week-16-fantasy-football-winners-losers-injuries-rankings-more)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-31 08:19 UTC · Sleeper league `1353605511664115712` · 
 - **Josh Allen** — [Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East](https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams)
 - **Josh Allen** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
-- **Patrick Mahomes** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
