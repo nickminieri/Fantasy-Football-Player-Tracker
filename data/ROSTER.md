@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2026-12-31 16:37 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2026-12-31 22:28 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -20,7 +20,7 @@ _Auto-generated 2026-12-31 16:37 UTC · Sleeper league `1353605511664115712` · 
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
 | RB | Will Shipley | PHI | #3 | Questionable | 24 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
-| WR | Denzel Boston | CLE | #1 | Active | 23 | 0 |
+| WR | Denzel Boston | CLE | #1 | Questionable | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Mike Evans | SF | #1 | Questionable | 33 | 12 |
 | WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
@@ -33,10 +33,11 @@ _Auto-generated 2026-12-31 16:37 UTC · Sleeper league `1353605511664115712` · 
 | TE | Oscar Delp | NO | #3 | Active | 23 | 0 |
 | K | Cameron Dicker | LAC | #1 | Active | 26 | 4 |
 | K | Tyler Bass | BUF | #1 | Active | 29 | 6 |
-| DEF | New Orleans Saints | NO | — | Active | — | — |
+| DEF | Denver Broncos | DEN | — | Active | — | — |
 
 ## Recent News
 
+- **Josh Allen** — [One thing you need to do when setting your championship fantasy football lineup](https://www.espn.com/fantasy/football/story/_/id/50930275/week-17-lineup-need-know-tips-advice-players-picks)
 - **Patrick Mahomes** — [Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026](https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics)
 - **Josh Allen** — [Gibbs, Hubbard among most common players on rosters of fantasy football finalists](https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team)
 - **Samaje Perine** — [Fantasy football pickups: Jordyn Tyson, Justice Hill lead the way for Week 17](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50900727/fantasy-football-waivers-free-agent-pickups-nfl-week-17)
@@ -61,4 +62,3 @@ _Auto-generated 2026-12-31 16:37 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Patriots-Chiefs betting preview: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props)
 - **Josh Allen** — [Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more)
 - **Josh Allen** — [Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East](https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams)
-- **Josh Allen** — [Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title](https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title)
