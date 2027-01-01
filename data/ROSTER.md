@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2027-01-01 03:04 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2027-01-01 11:38 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -22,10 +22,10 @@ _Auto-generated 2027-01-01 03:04 UTC · Sleeper league `1353605511664115712` · 
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Denzel Boston | CLE | #1 | Questionable | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
-| WR | Stefon Diggs | WAS | #1 | Questionable | 33 | 11 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Mack Hollins | NE | #2 | Active | 33 | 9 |
-| WR | Mike Evans | SF | #2 | Questionable | 33 | 12 |
+| WR | Stefon Diggs | WAS | #2 | Questionable | 33 | 11 |
+| WR | Mike Evans | SF | #3 | Questionable | 33 | 12 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Questionable | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
@@ -37,6 +37,7 @@ _Auto-generated 2027-01-01 03:04 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Josh Allen** — [Joe Brady for Coach of the Year? Josh Allen and the Bills certainly think so](https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen)
 - **Josh Allen** — [One thing you need to do when setting your championship fantasy football lineup](https://www.espn.com/fantasy/football/story/_/id/50930275/week-17-lineup-need-know-tips-advice-players-picks)
 - **Patrick Mahomes** — [Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026](https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics)
 - **Josh Allen** — [Gibbs, Hubbard among most common players on rosters of fantasy football finalists](https://www.espn.com/fantasy/football/story/_/id/50911352/most-common-players-fantasy-football-playoff-final-team)
@@ -61,4 +62,3 @@ _Auto-generated 2027-01-01 03:04 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it](https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates)
 - **Patrick Mahomes** — [Patriots-Chiefs betting preview: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props)
 - **Josh Allen** — [Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet](https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more)
-- **Josh Allen** — [Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East](https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams)
