@@ -1,6 +1,6 @@
 # My Dynasty Roster
 
-_Auto-generated 2027-01-01 19:27 UTC · Sleeper league `1353605511664115712` · 30 players_
+_Auto-generated 2027-01-02 00:52 UTC · Sleeper league `1353605511664115712` · 30 players_
 
 | Pos | Player | Team | Depth | Status | Age | Exp |
 |-----|--------|------|-------|--------|-----|-----|
@@ -18,14 +18,14 @@ _Auto-generated 2027-01-01 19:27 UTC · Sleeper league `1353605511664115712` · 
 | RB | Seth McGowan | IND | #2 | Active | 25 | 0 |
 | RB | Tyrone Tracy Jr. | NYG | #2 | Active | 27 | 2 |
 | RB | Ray Davis | BUF | #3 | Active | 27 | 2 |
-| RB | Will Shipley | PHI | #3 | Questionable | 24 | 2 |
+| RB | Will Shipley | PHI | #3 | Out | 24 | 2 |
 | WR | Chris Olave | NO | #1 | Active | 26 | 4 |
 | WR | Denzel Boston | CLE | #1 | Active | 23 | 0 |
 | WR | Garrett Wilson | NYJ | #1 | Active | 26 | 4 |
 | WR | Zay Flowers | BAL | #1 | Active | 26 | 3 |
 | WR | Mack Hollins | NE | #2 | Active | 33 | 9 |
 | WR | Stefon Diggs | WAS | #2 | Questionable | 33 | 11 |
-| WR | Mike Evans | SF | #3 | Questionable | 33 | 12 |
+| WR | Mike Evans | SF | #3 | Out | 33 | 12 |
 | WR | Jaylin Noel | HOU | #8 | IR | 24 | 1 |
 | TE | Kyle Pitts Sr. | ATL | #1 | Active | 26 | 5 |
 | TE | Mark Andrews | BAL | #1 | Active | 31 | 8 |
@@ -37,6 +37,9 @@ _Auto-generated 2027-01-01 19:27 UTC · Sleeper league `1353605511664115712` · 
 
 ## Recent News
 
+- **Mike Evans** — [49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel](https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel)
+- **Mike Evans** — [Fantasy football Week 17 inactives: Who is playing, who is out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active)
+- **Stefon Diggs** — [Fantasy football Week 17 inactives: Who is playing, who is out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50928747/fantasy-football-injuries-nfl-week-17-inactive-active)
 - **Tony Pollard** — [Week 17 betting preview: Analysis, best bets and touchdown predictions](https://www.espn.com/espn/betting/story/_/id/50931366/week-17-nfl-odds-best-bets-touchdown-predictions)
 - **Josh Allen** — [Joe Brady for Coach of the Year? Josh Allen and the Bills certainly think so](https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen)
 - **Josh Allen** — [One thing you need to do when setting your championship fantasy football lineup](https://www.espn.com/fantasy/football/story/_/id/50930275/week-17-lineup-need-know-tips-advice-players-picks)
@@ -59,6 +62,3 @@ _Auto-generated 2027-01-01 19:27 UTC · Sleeper league `1353605511664115712` · 
 - **Patrick Mahomes** — [Chris Jones: Super Bowl 'far-fetched' for Chiefs after another close loss](https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats)
 - **Samaje Perine** — [Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)
 - **Patrick Mahomes** — [Patriots shock Chiefs with late TD, improve playoff chances](https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf)
-- **Samaje Perine** — [Fantasy football pickups: Mendoza, Wilson lead the way for Week 16](https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16)
-- **Patrick Mahomes** — [How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it](https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates)
-- **Patrick Mahomes** — [Patriots-Chiefs betting preview: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props)
